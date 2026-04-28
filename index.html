@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMS1 Assignment Two</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.1/buzz.min.js"></script>
+
+<style>
+            .row{
+               display: flex;
+               justify-content: center;
+               gap: 20px;
+               margin: 10px auto;
+            }
+            .image-container img{
+                width: 200px;
+            }
+        </style>
+
+
+</head>
+<body style="background-color:rgb(255, 255, 238);">
+
+    <div class="row">
+    
+        <div class="image-container"><img id="laundry1" src="img/Icon Suite Assignment 2_icon-1.png" width="200" height="200"/></div>
+        <div class="image-container"><img id="brush1" src="img/Icon Suite Assignment 2_icon-2.png" width="200" height="200"/></div>
+        <div class="image-container"><img id="cook1" src="img/Icon Suite Assignment 2_icon-3.png" width="200" height="200"/></div>
+        </div>
+
+
+    <div class="row">
+
+        <div class="image-container"><img id="dish1" src="img/Icon Suite Assignment 2_icon-4.png" width="200" height="200"/></div>
+        <div class="image-container"><img id="blanket1" src="img/Icon Suite Assignment 2_icon-5.png" width="200" height="200"/></div>
+        <div class="image-container"><img id="trash1" src="img/Icon Suite Assignment 2_icon-6.png" width="200" height="200"/></div>
+        </div>
+
+    <div class="row">   
+    
+    <div class="image-container"><img id="water1" src="img/Icon Suite Assignment 2_icon-7.png" width="200" height="200"/></div>
+    <div class="image-container"><img id="pet1" src="img/Icon Suite Assignment 2_icon-8.png" width="200" height="200"/></div>
+    <div class="image-container"><img id="homework1" src="img/Icon Suite Assignment 2_icon-9.png" width="200" height="200"/></div>
+</div> 
+
+
+ 
+<script>
+const laundry1Element = document.getElementById('laundry1');
+const laundry1Sound = new Audio ()
+laundry1Sound.src = 'sound/laundry_01.mp3';
+laundry1Element.onpointerdown = () => {
+    laundry1Sound.play();  
+    laundry1Element.src = "img/Icon Suite Assignment 2_icon-1-alt.png"
+    setTimeout(() => {
+        laundry1Element.src = "img/Icon Suite Assignment 2_icon-1.png"
+    }, 2000);
+}
+</script>
+
+<script>
+const brush1Element = document.getElementById('brush1');
+const brush1Sound = new Audio ()
+brush1Sound.src = 'sound/brushteth.mp3';
+brush1Element.onpointerdown = () => {
+    brush1Sound.play();  
+    brush1Element.src = "img/Icon Suite Assignment 2_icon-2-alt.png"
+    setTimeout(() => {
+        brush1Element.src = "img/Icon Suite Assignment 2_icon-2.png"
+    }, 2000);
+}
+</script>
+
+<script>
+const cook1Element = document.getElementById('cook1');
+const cook1Sound = new Audio ()
+cook1Sound.src = 'sound/Pan fry_02.mp3';
+cook1Element.onpointerdown = () => {
+    cook1Sound.play();  
+    cook1Element.src = "img/Icon Suite Assignment 2_icon-3-alt.png"
+    setTimeout(() => {
+        cook1Element.src = "img/Icon Suite Assignment 2_icon-3.png"
+    }, 2000);
+}
+</script>
+
+<script>
+const dish1Element = document.getElementById('dish1');
+const dish1Sound = new Audio ()
+dish1Sound.src = 'sound/glass.mp3';
+dish1Element.onpointerdown = () => {
+    dish1Sound.play();  
+    dish1Element.src = "img/Icon Suite Assignment 2_icon-4-alt.png"
+    setTimeout(() => {
+        dish1Element.src = "img/Icon Suite Assignment 2_icon-4.png"
+    }, 2000);
+}
+</script>
+
+<script>
+const blanket1Element = document.getElementById('blanket1');
+const blanket1Sound = new Audio ()
+blanket1Sound.src = 'sound/fabric.mp3';
+blanket1Element.onpointerdown = () => {
+    blanket1Sound.play();  
+    blanket1Element.src = "img/Icon Suite Assignment 2_icon-5.png"
+    setTimeout(() => {
+        blanket1Element.src = "img/Icon Suite Assignment 2_icon-5-alt (2).png"
+    }, 2000);
+}
+</script>
+
+<script>
+const trash1Element = document.getElementById('trash1');
+const trash1Sound = new Audio ()
+trash1Sound.src = 'sound/Trash_.mp3';
+trash1Element.onpointerdown = () => {
+    trash1Sound.play();  
+    trash1Element.src = "img/Icon Suite Assignment 2_icon-6-alt.png"
+    setTimeout(() => {
+        trash1Element.src = "img/Icon Suite Assignment 2_icon-6.png"
+    }, 2000);
+}
+</script>
+
+<script>
+const water1Element = document.getElementById('water1');
+const water1Sound = new Audio ()
+water1Sound.src = 'sound/water.mp3';
+water1Element.onpointerdown = () => {
+    water1Sound.play();  
+    water1Element.src = "img/Icon Suite Assignment 2_icon-7-alt.png"
+    setTimeout(() => {
+        water1Element.src = "img/Icon Suite Assignment 2_icon-7.png"
+    }, 2000);
+}
+</script>
+
+<script>
+const pet1Element = document.getElementById('pet1');
+const pet1Sound = new Audio ()
+pet1Sound.src = 'sound/Dog treat_01.mp3';
+pet1Element.onpointerdown = () => {
+    pet1Sound.play();  
+    pet1Element.src = "img/Icon Suite Assignment 2_icon-8-alt.png"
+    setTimeout(() => {
+        pet1Element.src = "img/Icon Suite Assignment 2_icon-8.png"
+    }, 2000);
+}
+</script>
+
+<script>
+const homework1Element = document.getElementById('homework1');
+const homework1Sound = new Audio ()
+homework1Sound.src = 'sound/pencil_01.mp3';
+homework1Element.onpointerdown = () => {
+    homework1Sound.play();  
+    homework1Element.src = "img/Icon Suite Assignment 2_icon-9-alt.png"
+    setTimeout(() => {
+        homework1Element.src = "img/Icon Suite Assignment 2_icon-9.png"
+    }, 2000);
+}
+</script>
+
+</body>
+    
+</html>
